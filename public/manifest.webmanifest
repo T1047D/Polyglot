@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Polyglot — Multilingual Learning Platform",
+  "short_name": "Polyglot",
+  "description": "Structured multilingual learning platform with vocabulary, phrases, conversation patterns, flashcards, spaced repetition, and examinations.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0284C7",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
