@@ -1,0 +1,6 @@
+{
+  "name": "Polyglot",
+  "description": "A modular, offline-capable multilingual learning platform with structured vocabulary, phrases, conversation patterns, interactive flashcards, spaced repetition, and adaptive examinations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
